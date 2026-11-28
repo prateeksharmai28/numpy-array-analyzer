@@ -19,7 +19,9 @@ Input format: first line is `n` (2 ≤ n ≤ 100), second line has `n` space-sep
 
 Input:
 5
+
 1 2 3 4 5
+
 
 Output:
 Maximum: 5
